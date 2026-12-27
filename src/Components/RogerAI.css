@@ -1,0 +1,134 @@
+
+.roger-ai-container {
+  position: fixed;
+  right: 25px;
+  bottom: 25px;
+  z-index: 9999;
+  font-family: Arial, sans-serif;
+}
+
+.roger-ai-toggle {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+  color: white;
+  border: none;
+  padding: 15px 22px;
+  border-radius: 30px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 5px 20px #0284c755;
+  transition: 0.3s;
+}
+
+.roger-ai-toggle:hover {
+  transform: translateY(-4px);
+}
+
+.roger-ai-window {
+  width: 350px;
+  height: 450px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 5px 30px #0003;
+  margin-bottom: 15px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.roger-ai-header {
+  background: linear-gradient(135deg, #0284c7, #2563eb);
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.roger-ai-header h3 {
+  margin: 0 0 5px;
+}
+
+.roger-ai-header span {
+  font-size: 12px;
+}
+
+.roger-ai-header button {
+  background: transparent;
+  color: white;
+  border: none;
+  font-size: 27px;
+  cursor: pointer;
+}
+
+.roger-ai-messages {
+  flex: 1;
+  padding: 15px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.roger-message {
+  max-width: 85%;
+  padding: 11px 14px;
+  border-radius: 13px;
+  font-size: 14px;
+  line-height: 1.5;
+  overflow-wrap: anywhere;
+}
+
+.roger-message.assistant {
+  background: #e2e8f0;
+  color: #1e293b;
+  align-self: flex-start;
+}
+
+.roger-message.user {
+  background: #2563eb;
+  color: white;
+  align-self: flex-end;
+}
+
+.roger-ai-form {
+  display: flex;
+  padding: 12px;
+  border-top: 1px solid #e2e8f0;
+  gap: 8px;
+}
+
+.roger-ai-form input {
+  flex: 1;
+  min-width: 0;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 20px;
+  outline: none;
+}
+
+.roger-ai-form button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 20px;
+  cursor: pointer;
+}
+
+.roger-ai-form button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+@media (max-width: 480px) {
+  .roger-ai-container {
+    right: 12px;
+    bottom: 12px;
+  }
+
+  .roger-ai-window {
+    width: min(350px, calc(100vw - 24px));
+    height: min(450px, 65vh);
+  }
+}
